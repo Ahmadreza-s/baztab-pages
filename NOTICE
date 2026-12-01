@@ -1,0 +1,25 @@
+Baztab / بازتاب 0.3.0
+Persian product adaptation, 2026.
+
+This product contains source code from Obsei:
+https://github.com/obsei/obsei
+Upstream snapshot: cd3e51cdc382ee936a81c5d4387efbae75d63f8a
+Copyright the Obsei authors and contributors, including Lalit Pagaria.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Modifications: independent Baztab product/CLI/HTTP application; complete Persian
+RTL interface and visual identity; Persian normalization and rule-based analysis;
+Iranian PII patterns; Cafe Bazaar review connector; authorized Divar message
+webhook intake; local redacted-only storage; Persian documentation and tests.
+Original library namespaces and upstream copyright/license notices are retained
+for provenance and compatibility. Baztab is not an official product of Obsei,
+Cafe Bazaar, or Divar.
+
+Vazirmatn font is licensed under the SIL Open Font License 1.1. Its license is
+included with the bundled frontend font files.
+
+Version 0.2 adds structured real-model inference, evidence-validated semantic issue
+grouping, background jobs, and linked 3D/2D analytics. Three.js is under the MIT
+license, bundled at baztab/static/licenses/THREE-LICENSE.txt. Model weights are
+not bundled. Optional mlx-community/Qwen3.5-9B-4bit derives from Qwen3.5-9B under
+Apache-2.0; see the linked model card and AI setup documentation.
